@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    display: grid;
+    grid-template-areas: 
+    "header header header"
+    "Sidebar content1 content1"
+    "footer footer footer"; 
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    grid-template-rows: 80px auto 60px;
+    gap: 5px;
+}
+.container .header{
+    grid-area: header;
+    align-items: center;
+    box-shadow: 0 0 12px 0 rgb(22, 85, 85);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.container .header img{
+    width: 90px;
+    height: 90px;
+}
+.container .header h1{
+    padding: 20px;
+}
+.container .header input{
+    width: 600px;
+    padding: 13px;
+    border-radius: 19px;
+}
+.container .header .links .btn{
+    background: rgb(91, 89, 89);
+    padding: 10px;
+    margin-right: 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+}
+.container .header .links a:hover {
+    font-size: 18px;
+    font-weight: 600;
+}
+.container .Sidebar{
+    grid-area: Sidebar;
+    padding: 100px;
+    text-align: center; 
+}
+.container .Sidebar .links2{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+}
+.container .Sidebar .links2 .line1{
+    border-bottom: 2px solid gray;
+    width: 270px;
+    padding: 10px;
+}
+.container .Sidebar .links2 a{
+    text-decoration: none;
+    margin-top: 20px;
+}
+.container .Sidebar .links2 a:hover{
+    font-size: 18px;
+    font-weight: 600;
+}
+.container .content1{
+    grid-area: content1;
+    padding: 120px 20px;
+    text-align: center;
+    box-shadow: 0 0 10px gray;   
+    border-radius: 4px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 3fr 3fr 3fr 3fr ;
+    column-gap: 10px;
+    row-gap: 170px;
+}
+.content1 .box h4{
+    padding: 15px;
+}
+.container .box{
+    height: 50px;
+    display: grid;
+    place-content: center;   
+}
+.container .box img{
+    object-fit: contain;
+    width: 100%; 
+    height: 100%; 
+    border-radius: 8px;
+    transition: all ease-in 0.1s;
+}
+.container .box img:hover{
+   transform: scale(1.02);
+   box-shadow: 0 8px 16px 10px rgba(0,0,0,0.2);
+}
+.container .footer{
+    grid-area: footer;
+    background: rgb(91, 89, 89);
+    padding: 20px;
+    text-align: center;
+    color: white;
+    height: 70px;
+    margin-bottom: 10px;
+}
+
+    
